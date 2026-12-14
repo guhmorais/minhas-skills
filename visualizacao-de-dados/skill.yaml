@@ -1,0 +1,5 @@
+name: "visualizacao-de-dados"
+title: "Visualização de Dados"
+description: "Escolha de gráfico pela pergunta, honestidade de eixo e escala, cor com função e segurança para daltonismo, dashboard que guia o olho. Contexto de uso: Power BI como ferramenta principal e indicadores operacionais (disponibilidade mecânica, MTTR, MTBF, eficiência). Use ao criar ou revisar dashboard, escolher gráfico ou criticar painel que confunde."
+category: "Work and knowledge"
+include_in_prompt: true

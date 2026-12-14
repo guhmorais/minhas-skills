@@ -1,0 +1,5 @@
+name: "curriculo-direcionado"
+title: "Currículo Direcionado"
+description: "Adaptar um currículo a uma vaga: mapa requisito x evidência, palavra-chave ATS só com prova, lacuna honesta, registro das mudanças. Regras: nunca fabricar experiência, cargo, data, senioridade, certificação, fluência ou número; respeitar critérios de elegibilidade definidos pela pessoa candidata; revisão antes de qualquer envio. Use ao preparar ou revisar currículo para uma vaga."
+category: "Work and knowledge"
+include_in_prompt: true

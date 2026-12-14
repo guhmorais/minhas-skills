@@ -1,0 +1,5 @@
+name: "governanca-de-automacao"
+title: "Governança de Automação"
+description: "Decidir o que vale automatizar e com que travas: avaliação de ganho, criticidade, dependências e escala, veredito claro, estrutura padrão de fluxo, idempotência, registro, testes e fallback manual. Contexto de uso: Power Automate, interesse em n8n, aprovação humana para ação sensível, senhas só em cofre seguro e navegador headless só com autorização. Use ao avaliar, desenhar ou revisar automação."
+category: "Work and knowledge"
+include_in_prompt: true

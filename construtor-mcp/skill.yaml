@@ -1,0 +1,5 @@
+name: "construtor-mcp"
+title: "Construtor MCP"
+description: "Projetar, construir e revisar servidores MCP: nome e descrição de ferramenta que o agente entende de primeira, parâmetro tipado e validado, menor privilégio, escrita com aprovação, credencial fora do código e teste com agente de verdade. Voltada a experimentos com agentes e ferramentas de controle com aprovação. Use ao criar servidor MCP ou auditar um de terceiro antes de conectar."
+category: "Work and knowledge"
+include_in_prompt: true
