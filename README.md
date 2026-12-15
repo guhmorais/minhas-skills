@@ -13,7 +13,7 @@ por um agente antes de executar a tarefa correspondente.
 | [`visualizacao-de-dados`](visualizacao-de-dados/) | Escolha de gráfico pela pergunta, honestidade de eixo e escala, cor com função e segurança para daltonismo, dashboard que guia o olho. |
 | [`governanca-de-automacao`](governanca-de-automacao/) | Decidir o que vale automatizar e com que travas: ganho, criticidade, dependências e escala, veredito claro, estrutura padrão de fluxo, testes e fallback manual. |
 | [`curriculo-direcionado`](curriculo-direcionado/) | Adaptar um currículo a uma vaga: mapa requisito × evidência, palavra-chave ATS só com prova, lacuna honesta e registro das mudanças. Nunca fabricar experiência, cargo, data ou número. |
-| [`crescimento-no-x`](crescimento-no-x/) | Conteúdo e crescimento orgânico no X para uma persona anônima focada em IA: posicionamento, mistura de conteúdo, thread que segura leitura, verificação como formato-assinatura e métrica sem vaidade. Sem spam e sem engajamento falso. |
+| [`crescimento-no-x`](crescimento-no-x/) | Conteúdo técnico e crescimento orgânico no X, com foco em IA: posicionamento, mistura de conteúdo, thread que segura leitura, verificação como formato-assinatura e métrica sem vaidade. Sem spam e sem engajamento falso. |
 | [`construtor-mcp`](construtor-mcp/) | Projetar, construir e revisar servidores MCP: ferramenta que o agente entende de primeira, parâmetro tipado e validado, menor privilégio, escrita com aprovação e credencial fora do código. |
 
 ## Como usar
