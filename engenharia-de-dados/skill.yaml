@@ -1,5 +1,5 @@
 name: "engenharia-de-dados"
 title: "Engenharia de Dados"
-description: "Pipelines de dados confiáveis: camadas bronze/prata/ouro, ETL/ELT, SQL e dbt com testes de qualidade, idempotência, reprocessamento por janela e observabilidade. Contexto de uso: Power BI e Excel avançado, SQL/Python em evolução, interesse em GCP/BigQuery e dbt, Oracle Cloud Always Free para experimentos. Use ao desenhar ou revisar pipeline, modelar dados para BI, investigar dado errado ou estudar para vaga de dados."
+description: "Pipelines de dados confiáveis: camadas bronze/prata/ouro, ETL/ELT, SQL e dbt com testes de qualidade, idempotência, reprocessamento por janela e observabilidade. Contexto de uso: Power BI e Excel avançado, SQL e Python, GCP/BigQuery e dbt, nuvem gratuita ou VPS própria para experimentos. Use ao desenhar ou revisar pipeline, modelar dados para BI, investigar dado errado ou estudar para vaga de dados."
 category: "Work and knowledge"
 include_in_prompt: true

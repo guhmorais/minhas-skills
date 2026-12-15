@@ -14,15 +14,14 @@ segurança do ambiente, valem as regras do ambiente.
 
 ## Contexto de uso
 
-Contexto típico: transição de operação/PCM e gestão de frota para Dados, BI,
-IA aplicada e Automação. Base frequente: Power BI, Excel avançado e Power
-Query; SQL e Python em evolução. GCP/BigQuery, dbt e nuvem gratuita podem
-entrar como trilha de estudo e experimento. Não declare senioridade,
-certificação ou experiência não confirmada: ao apresentar projeto ou estudo,
-separe o que já foi feito do que está em aprendizado. Experiência operacional
-(disponibilidade mecânica, MTTR, MTBF, eficiência de frota) é repertório de
-domínio — use como exemplo e caso de uso, sem transformar em título de
-engenharia de dados.
+Contexto típico: profissional de dados e BI que trabalha com Power BI,
+Excel avançado e Power Query, com SQL e Python no dia a dia ou em evolução.
+GCP/BigQuery, dbt e nuvem gratuita podem entrar como trilha de estudo e
+experimento. Não declare senioridade, certificação ou experiência não
+confirmada: ao apresentar projeto ou estudo, separe o que já foi feito do
+que está em aprendizado. Experiência de domínio no negócio (operação,
+logística, financeiro, varejo) é repertório valioso — use como exemplo e
+caso de uso, sem transformar em título de engenharia de dados.
 
 ## Regra central
 
@@ -84,7 +83,7 @@ separação lógica: bruto preservado, limpeza reproduzível, saída documentada
   evite `SELECT *` em tabela grande e confira custo antes de consulta pesada.
 - **dbt:** entra quando houver mais de uma transformação encadeada; o ganho é
   teste, documentação e linhagem, não só organizar SQL.
-- **Oracle Always Free:** serve para experimento e serviço pessoal pequeno;
+- **Nuvem gratuita ou VPS própria:** serve para experimento e serviço pessoal pequeno;
   não é onde dado sensível de empresa deve morar.
 - **Streaming (Kafka etc.):** só quando o atraso de minutos realmente dói.
   Para a maioria dos casos, lote de hora em hora ou diário resolve com
