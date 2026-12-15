@@ -10,12 +10,14 @@ Método assimilado de `msitarzewski/agency-agents` (MIT) e reescrito em pt-BR;
 atribuição em `CREDITS.md`. Onde esta skill conflitar com as regras de
 segurança do ambiente, valem as regras do ambiente.
 
-## Contexto: persona anônima
+## Contexto: conteúdo técnico
 
-Conta anônima totalmente focada em IA. Regras que não se negociam:
+Conta de conteúdo técnico focada em IA, para quem quer construir autoridade
+no tema publicando análise útil em vez de hype. Regras que não se negociam:
 
-- **Nunca expor a identidade pessoal** nem ligar a persona a qualquer perfil pessoal ou profissional: nada de nome, empresa, cidade, foto pessoal ou detalhe que conecte os
-  dois mundos.
+- **Separar conteúdo técnico de vida pessoal:** a conta fala do tema, não
+  da rotina de quem publica. Nada de detalhe pessoal que não ajude o leitor
+  a entender o assunto.
 - **Nada de spam, automação de engajamento falso, compra de seguidores ou
   grupo de troca de like.** Crescimento é orgânico ou não é.
 - **Nada é postado sem aprovação** no texto final. Esta skill produz
@@ -80,7 +82,7 @@ responda provocação expondo dado pessoal para "provar" algo.
 - Postar link de afiliado ou indicação sem declarar interesse.
 - Automatizar resposta, like ou follow: além de proibido nesta skill, arrisca a
   conta.
-- Misturar vida pessoal para "humanizar" e furar o anonimato da persona.
+- Misturar vida pessoal para "humanizar" e desviar a conta do tema técnico.
 
 ## Entregável
 
